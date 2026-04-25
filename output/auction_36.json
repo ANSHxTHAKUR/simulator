@@ -1,0 +1,365 @@
+{
+  "auction_id": 36,
+  "attributes": [
+    95.02,
+    72.52,
+    75.44,
+    85.51,
+    48.14,
+    54.62,
+    18.05,
+    93.24,
+    52.59,
+    20,
+    28.5,
+    25.17,
+    64.74,
+    10.4,
+    0.73,
+    73.21,
+    1.32,
+    47.92,
+    66.39,
+    74.86
+  ],
+  "timeout_ms": 2000,
+  "total_bidders": 100,
+  "bids_received": 65,
+  "bids_timed_out": 30,
+  "bids_dropped": 5,
+  "bids": [
+    {
+      "bidder_id": 70,
+      "amount": 641.06,
+      "latency_ms": 116
+    },
+    {
+      "bidder_id": 44,
+      "amount": 625.41,
+      "latency_ms": 1258
+    },
+    {
+      "bidder_id": 62,
+      "amount": 614.97,
+      "latency_ms": 220
+    },
+    {
+      "bidder_id": 34,
+      "amount": 614.69,
+      "latency_ms": 1961
+    },
+    {
+      "bidder_id": 50,
+      "amount": 611.18,
+      "latency_ms": 1333
+    },
+    {
+      "bidder_id": 72,
+      "amount": 609.7,
+      "latency_ms": 1336
+    },
+    {
+      "bidder_id": 100,
+      "amount": 604.94,
+      "latency_ms": 1957
+    },
+    {
+      "bidder_id": 9,
+      "amount": 599.03,
+      "latency_ms": 992
+    },
+    {
+      "bidder_id": 96,
+      "amount": 598.07,
+      "latency_ms": 479
+    },
+    {
+      "bidder_id": 37,
+      "amount": 596.57,
+      "latency_ms": 1445
+    },
+    {
+      "bidder_id": 22,
+      "amount": 594.57,
+      "latency_ms": 800
+    },
+    {
+      "bidder_id": 38,
+      "amount": 585.2,
+      "latency_ms": 1782
+    },
+    {
+      "bidder_id": 21,
+      "amount": 573.8,
+      "latency_ms": 480
+    },
+    {
+      "bidder_id": 68,
+      "amount": 570.18,
+      "latency_ms": 1020
+    },
+    {
+      "bidder_id": 51,
+      "amount": 561.81,
+      "latency_ms": 1902
+    },
+    {
+      "bidder_id": 53,
+      "amount": 558.4,
+      "latency_ms": 1671
+    },
+    {
+      "bidder_id": 49,
+      "amount": 554.42,
+      "latency_ms": 1207
+    },
+    {
+      "bidder_id": 54,
+      "amount": 549.98,
+      "latency_ms": 871
+    },
+    {
+      "bidder_id": 94,
+      "amount": 545.26,
+      "latency_ms": 1251
+    },
+    {
+      "bidder_id": 30,
+      "amount": 544.23,
+      "latency_ms": 1797
+    },
+    {
+      "bidder_id": 5,
+      "amount": 544.22,
+      "latency_ms": 1306
+    },
+    {
+      "bidder_id": 4,
+      "amount": 543.34,
+      "latency_ms": 1083
+    },
+    {
+      "bidder_id": 63,
+      "amount": 543.28,
+      "latency_ms": 17
+    },
+    {
+      "bidder_id": 16,
+      "amount": 541.66,
+      "latency_ms": 369
+    },
+    {
+      "bidder_id": 81,
+      "amount": 540.44,
+      "latency_ms": 1043
+    },
+    {
+      "bidder_id": 32,
+      "amount": 536.51,
+      "latency_ms": 1898
+    },
+    {
+      "bidder_id": 26,
+      "amount": 535.03,
+      "latency_ms": 38
+    },
+    {
+      "bidder_id": 39,
+      "amount": 531.54,
+      "latency_ms": 1300
+    },
+    {
+      "bidder_id": 12,
+      "amount": 527.85,
+      "latency_ms": 803
+    },
+    {
+      "bidder_id": 77,
+      "amount": 527.56,
+      "latency_ms": 264
+    },
+    {
+      "bidder_id": 43,
+      "amount": 526.57,
+      "latency_ms": 1852
+    },
+    {
+      "bidder_id": 45,
+      "amount": 520.63,
+      "latency_ms": 390
+    },
+    {
+      "bidder_id": 11,
+      "amount": 514.22,
+      "latency_ms": 1118
+    },
+    {
+      "bidder_id": 24,
+      "amount": 502.84,
+      "latency_ms": 1109
+    },
+    {
+      "bidder_id": 3,
+      "amount": 497.61,
+      "latency_ms": 702
+    },
+    {
+      "bidder_id": 74,
+      "amount": 493.34,
+      "latency_ms": 1541
+    },
+    {
+      "bidder_id": 75,
+      "amount": 483.42,
+      "latency_ms": 747
+    },
+    {
+      "bidder_id": 79,
+      "amount": 481.77,
+      "latency_ms": 1534
+    },
+    {
+      "bidder_id": 95,
+      "amount": 474.51,
+      "latency_ms": 1455
+    },
+    {
+      "bidder_id": 6,
+      "amount": 466.36,
+      "latency_ms": 1539
+    },
+    {
+      "bidder_id": 35,
+      "amount": 464.81,
+      "latency_ms": 1862
+    },
+    {
+      "bidder_id": 66,
+      "amount": 464.66,
+      "latency_ms": 638
+    },
+    {
+      "bidder_id": 23,
+      "amount": 453.65,
+      "latency_ms": 1482
+    },
+    {
+      "bidder_id": 7,
+      "amount": 451.2,
+      "latency_ms": 1616
+    },
+    {
+      "bidder_id": 20,
+      "amount": 447.55,
+      "latency_ms": 230
+    },
+    {
+      "bidder_id": 18,
+      "amount": 447.5,
+      "latency_ms": 1008
+    },
+    {
+      "bidder_id": 82,
+      "amount": 440.55,
+      "latency_ms": 811
+    },
+    {
+      "bidder_id": 69,
+      "amount": 438.46,
+      "latency_ms": 806
+    },
+    {
+      "bidder_id": 29,
+      "amount": 436.34,
+      "latency_ms": 1329
+    },
+    {
+      "bidder_id": 46,
+      "amount": 421.25,
+      "latency_ms": 1558
+    },
+    {
+      "bidder_id": 61,
+      "amount": 420.67,
+      "latency_ms": 1837
+    },
+    {
+      "bidder_id": 15,
+      "amount": 420.55,
+      "latency_ms": 794
+    },
+    {
+      "bidder_id": 65,
+      "amount": 420.55,
+      "latency_ms": 810
+    },
+    {
+      "bidder_id": 73,
+      "amount": 416.83,
+      "latency_ms": 1453
+    },
+    {
+      "bidder_id": 85,
+      "amount": 408.16,
+      "latency_ms": 88
+    },
+    {
+      "bidder_id": 36,
+      "amount": 403.04,
+      "latency_ms": 833
+    },
+    {
+      "bidder_id": 91,
+      "amount": 398.83,
+      "latency_ms": 326
+    },
+    {
+      "bidder_id": 10,
+      "amount": 396.49,
+      "latency_ms": 1106
+    },
+    {
+      "bidder_id": 59,
+      "amount": 382.46,
+      "latency_ms": 924
+    },
+    {
+      "bidder_id": 71,
+      "amount": 377.73,
+      "latency_ms": 1483
+    },
+    {
+      "bidder_id": 14,
+      "amount": 374.24,
+      "latency_ms": 1688
+    },
+    {
+      "bidder_id": 60,
+      "amount": 368.92,
+      "latency_ms": 1482
+    },
+    {
+      "bidder_id": 80,
+      "amount": 323.87,
+      "latency_ms": 922
+    },
+    {
+      "bidder_id": 40,
+      "amount": 297.75,
+      "latency_ms": 774
+    },
+    {
+      "bidder_id": 67,
+      "amount": 278.87,
+      "latency_ms": 1595
+    }
+  ],
+  "winner": {
+    "bidder_id": 70,
+    "amount": 641.06,
+    "latency_ms": 116
+  },
+  "started_at": "2026-04-25T17:36:49.79702+05:30",
+  "ended_at": "2026-04-25T17:36:51.797126+05:30",
+  "duration_ms": 2000
+}

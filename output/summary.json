@@ -1,0 +1,256 @@
+{
+  "config": {
+    "num_auctions": 40,
+    "num_bidders": 100,
+    "num_attributes": 20,
+    "timeout_ms": 2000,
+    "vcpu_limit": 2,
+    "memory_limit_mb": 512,
+    "seed": 42
+  },
+  "total_duration_ms": 2004,
+  "first_auction_start": "2026-04-25T17:36:49.793451+05:30",
+  "last_auction_end": "2026-04-25T17:36:51.797317+05:30",
+  "auctions": [
+    {
+      "auction_id": 1,
+      "winner_bidder_id": 22,
+      "winning_bid": 693.24,
+      "bids_received": 60
+    },
+    {
+      "auction_id": 2,
+      "winner_bidder_id": 48,
+      "winning_bid": 733.02,
+      "bids_received": 61
+    },
+    {
+      "auction_id": 3,
+      "winner_bidder_id": 22,
+      "winning_bid": 528.11,
+      "bids_received": 68
+    },
+    {
+      "auction_id": 4,
+      "winner_bidder_id": 99,
+      "winning_bid": 769.96,
+      "bids_received": 60
+    },
+    {
+      "auction_id": 5,
+      "winner_bidder_id": 19,
+      "winning_bid": 769.12,
+      "bids_received": 64
+    },
+    {
+      "auction_id": 6,
+      "winner_bidder_id": 72,
+      "winning_bid": 576.9,
+      "bids_received": 62
+    },
+    {
+      "auction_id": 7,
+      "winner_bidder_id": 50,
+      "winning_bid": 586.3,
+      "bids_received": 67
+    },
+    {
+      "auction_id": 8,
+      "winner_bidder_id": 16,
+      "winning_bid": 665.45,
+      "bids_received": 67
+    },
+    {
+      "auction_id": 9,
+      "winner_bidder_id": 28,
+      "winning_bid": 789.33,
+      "bids_received": 67
+    },
+    {
+      "auction_id": 10,
+      "winner_bidder_id": 28,
+      "winning_bid": 799.3,
+      "bids_received": 77
+    },
+    {
+      "auction_id": 11,
+      "winner_bidder_id": 99,
+      "winning_bid": 679.26,
+      "bids_received": 67
+    },
+    {
+      "auction_id": 12,
+      "winner_bidder_id": 99,
+      "winning_bid": 703.59,
+      "bids_received": 53
+    },
+    {
+      "auction_id": 13,
+      "winner_bidder_id": 72,
+      "winning_bid": 414.93,
+      "bids_received": 70
+    },
+    {
+      "auction_id": 14,
+      "winner_bidder_id": 94,
+      "winning_bid": 684.14,
+      "bids_received": 61
+    },
+    {
+      "auction_id": 15,
+      "winner_bidder_id": 99,
+      "winning_bid": 615.06,
+      "bids_received": 63
+    },
+    {
+      "auction_id": 16,
+      "winner_bidder_id": 99,
+      "winning_bid": 737.9,
+      "bids_received": 66
+    },
+    {
+      "auction_id": 17,
+      "winner_bidder_id": 72,
+      "winning_bid": 623.78,
+      "bids_received": 73
+    },
+    {
+      "auction_id": 18,
+      "winner_bidder_id": 26,
+      "winning_bid": 531.09,
+      "bids_received": 62
+    },
+    {
+      "auction_id": 19,
+      "winner_bidder_id": 50,
+      "winning_bid": 599.89,
+      "bids_received": 66
+    },
+    {
+      "auction_id": 20,
+      "winner_bidder_id": 94,
+      "winning_bid": 728.75,
+      "bids_received": 64
+    },
+    {
+      "auction_id": 21,
+      "winner_bidder_id": 38,
+      "winning_bid": 526.44,
+      "bids_received": 59
+    },
+    {
+      "auction_id": 22,
+      "winner_bidder_id": 94,
+      "winning_bid": 690.89,
+      "bids_received": 72
+    },
+    {
+      "auction_id": 23,
+      "winner_bidder_id": 28,
+      "winning_bid": 491.73,
+      "bids_received": 63
+    },
+    {
+      "auction_id": 24,
+      "winner_bidder_id": 28,
+      "winning_bid": 521.98,
+      "bids_received": 60
+    },
+    {
+      "auction_id": 25,
+      "winner_bidder_id": 99,
+      "winning_bid": 698.77,
+      "bids_received": 64
+    },
+    {
+      "auction_id": 26,
+      "winner_bidder_id": 28,
+      "winning_bid": 707.83,
+      "bids_received": 63
+    },
+    {
+      "auction_id": 27,
+      "winner_bidder_id": 57,
+      "winning_bid": 509.72,
+      "bids_received": 64
+    },
+    {
+      "auction_id": 28,
+      "winner_bidder_id": 99,
+      "winning_bid": 694.49,
+      "bids_received": 70
+    },
+    {
+      "auction_id": 29,
+      "winner_bidder_id": 28,
+      "winning_bid": 649.96,
+      "bids_received": 66
+    },
+    {
+      "auction_id": 30,
+      "winner_bidder_id": 99,
+      "winning_bid": 894.31,
+      "bids_received": 54
+    },
+    {
+      "auction_id": 31,
+      "winner_bidder_id": 94,
+      "winning_bid": 591.08,
+      "bids_received": 61
+    },
+    {
+      "auction_id": 32,
+      "winner_bidder_id": 94,
+      "winning_bid": 695.21,
+      "bids_received": 55
+    },
+    {
+      "auction_id": 33,
+      "winner_bidder_id": 99,
+      "winning_bid": 778.82,
+      "bids_received": 57
+    },
+    {
+      "auction_id": 34,
+      "winner_bidder_id": 28,
+      "winning_bid": 686.35,
+      "bids_received": 66
+    },
+    {
+      "auction_id": 35,
+      "winner_bidder_id": 50,
+      "winning_bid": 669.64,
+      "bids_received": 58
+    },
+    {
+      "auction_id": 36,
+      "winner_bidder_id": 70,
+      "winning_bid": 641.06,
+      "bids_received": 65
+    },
+    {
+      "auction_id": 37,
+      "winner_bidder_id": 48,
+      "winning_bid": 707.56,
+      "bids_received": 60
+    },
+    {
+      "auction_id": 38,
+      "winner_bidder_id": 48,
+      "winning_bid": 832.44,
+      "bids_received": 59
+    },
+    {
+      "auction_id": 39,
+      "winner_bidder_id": 99,
+      "winning_bid": 756.51,
+      "bids_received": 65
+    },
+    {
+      "auction_id": 40,
+      "winner_bidder_id": 38,
+      "winning_bid": 655.31,
+      "bids_received": 58
+    }
+  ]
+}
